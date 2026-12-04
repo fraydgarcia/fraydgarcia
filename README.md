@@ -33,7 +33,7 @@ Written in Spanish for now; English versions are on the way.
 ## Path
 
 `AWS CLF-C02` (Jan 2027) → `AWS SAA-C03` (2027) → `HTB CPTS` (2027) → offensive cloud (flAWS, CloudGoat, Pacu, ARTE) and AI red teaming.
-Hack The Box **Ruby Tier, top 5% globally**.
+Hack The Box: **Ruby Tier in Season 12**, Pro Hacker rank, 71 machines owned ([profile](https://profile.hackthebox.com/profile/019cb2be-4437-7218-be1c-925201e0ae6d)).
 
 ## Toolbox
 
