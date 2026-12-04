@@ -17,7 +17,7 @@ One writeup a month on **[fraydgarcia.github.io](https://fraydgarcia.github.io/)
 | Repository | What it is |
 |---|---|
 | **[detection-rules](https://github.com/fraydgarcia/detection-rules)** | Every detection from my articles, in Sigma format, validated with `sigma check` on each push. |
-| **[htb-writeups](https://github.com/fraydgarcia/htb-writeups)** | Hack The Box writeups in report form: the signal behind each step, not just the commands. Retired machines only. |
+| **[htb-writeups](https://github.com/fraydgarcia/htb-writeups)** | Lab writeups in report form: the signal behind each step, not just the commands. |
 | **[tfg-honeypot-turismo](https://github.com/fraydgarcia/tfg-honeypot-turismo)** | A multi-service T-Pot honeypot posing as a small tourist business, exposed to the internet for seven weeks. |
 
 ## Recent research
@@ -29,15 +29,6 @@ Written in Spanish for now; English versions are on the way.
 - **[MLflow's SSRF and why CISA gave it 14 days](https://fraydgarcia.github.io/research/el-ssrf-de-mlflow-y-por-que-cisa-le-dio-14-dias/)** — A 9.3 that runs no code and walks off with the instance credentials via IMDS. *(ES)*
 
 [All research →](https://fraydgarcia.github.io/research/)
-
-## Path
-
-`AWS CLF-C02` (Jan 2027) → `AWS SAA-C03` (2027) → `HTB CPTS` (2027) → offensive cloud (flAWS, CloudGoat, Pacu, ARTE) and AI red teaming.
-Hack The Box: **Ruby Tier in Season 12**, Pro Hacker rank, 71 machines owned ([profile](https://profile.hackthebox.com/profile/019cb2be-4437-7218-be1c-925201e0ae6d)).
-
-## Toolbox
-
-`AWS` · `IAM` · `CloudTrail` · `GuardDuty` · `Pacu` · `Burp Suite` · `nmap` · `ffuf` · `Sigma` · `Elastic` · `Sysmon` · `MITRE ATT&CK` · `Linux` · `Windows` · `Active Directory` · `Python`
 
 ---
 
