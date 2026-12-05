@@ -22,11 +22,9 @@ One writeup a month on **[fraydgarcia.github.io](https://fraydgarcia.github.io/)
 
 ## Recent research
 
-Written in Spanish for now; English versions are on the way.
-
-- **[SSHole: the asterisk that opens the door](https://fraydgarcia.github.io/research/sshole-el-asterisco-que-abre-la-puerta/)** — CVE-2026-123158: SSH logins with any password on accounts that have none, and three Sigma rules. *(ES)*
-- **[PHP2Shell: you see the crash, not the exploit](https://fraydgarcia.github.io/research/php2shell-el-crash-se-ve-el-exploit-no/)** — A lab to find what the bug leaves in PHP logs when no IoCs were published. *(ES)*
-- **[MLflow's SSRF and why CISA gave it 14 days](https://fraydgarcia.github.io/research/el-ssrf-de-mlflow-y-por-que-cisa-le-dio-14-dias/)** — A 9.3 that runs no code and walks off with the instance credentials via IMDS. *(ES)*
+- **[SSHole: the asterisk that opens the door](https://fraydgarcia.github.io/research/sshole-el-asterisco-que-abre-la-puerta/)** — CVE-2026-123158: SSH logins with any password on accounts that have none, and three Sigma rules.
+- **[PHP2Shell: you can see the crash, not the exploit](https://fraydgarcia.github.io/research/php2shell-el-crash-se-ve-el-exploit-no/)** — A lab to find what the bug leaves in PHP logs when no IoCs were published.
+- **[The MLflow SSRF and why CISA gave it 14 days, not 3](https://fraydgarcia.github.io/research/el-ssrf-de-mlflow-y-por-que-cisa-le-dio-14-dias/)** — A 9.3 that runs no code and walks off with the instance credentials via IMDS.
 
 [All research →](https://fraydgarcia.github.io/research/)
 
